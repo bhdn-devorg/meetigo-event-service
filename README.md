@@ -1,0 +1,1 @@
+# meetigo-event-service
