@@ -26,7 +26,7 @@ public class Event {
 
     @ManyToOne
     @JoinColumn(name = "location_id")
-    private Coordinates locationId;
+    private Coordinate locationId;
 
     @Column(name = "location_visibility", nullable = false)
     private boolean locationVisibility = true;
