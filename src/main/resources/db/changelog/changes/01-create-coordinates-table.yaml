@@ -1,0 +1,22 @@
+databaseChangeLog:
+  - changeSet:
+      id: 01-create-coordinates-table
+      author: Bohdan Hovorukha
+      changes:
+        - createTable:
+            tableName: coordinates
+            columns:
+              - column:
+                  name: id
+                  type: bigint
+                  autoIncrement: true
+                  constraints:
+                    primaryKey: true
+                    unique: true
+                    nullable: false
+              - column:
+                  name: latitude
+                  type: double
+              - column:
+                  name: longitude
+                  type: double

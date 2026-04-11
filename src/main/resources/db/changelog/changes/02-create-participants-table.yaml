@@ -1,0 +1,15 @@
+databaseChangeLog:
+  - changeSet:
+      id: 02-create-participants-table
+      author: Bohdan Hovorukha
+      changes:
+        - createTable:
+            tableName: participants
+            columns:
+              - column:
+                  name: user_id
+                  type: bigint
+                  constraints:
+                    primaryKey: true
+                    nullable: false
+                    unique: true

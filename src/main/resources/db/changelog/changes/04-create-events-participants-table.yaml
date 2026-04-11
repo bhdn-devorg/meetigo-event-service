@@ -1,0 +1,22 @@
+databaseChangeLog:
+  - changeSet:
+      id: 04-create-events-participants-table
+      author: Bohdan Hovorukha
+      changes:
+        - createTable:
+            tableName: events_participants
+            columns:
+              - column:
+                  name: event_id
+                  type: bigint
+                  constraints:
+                    nullable: false
+                    foreignKeyName: fk_event_id_events_participants
+                    references: events(id)
+              - column:
+                  name: participant_id
+                  type: bigint
+                  constraints:
+                    nullable: false
+                    foreignKeyName: fk_participant_id_events_participants
+                    references: participants(user_id)
